@@ -1,0 +1,1 @@
+/usr/bin/cc -g CMakeFiles/hello.dir/hello.c.o -o Debug/hello  -Wl,-rpath,/root/home/Documents/opengl/sdl/test/build/Debug Debug/libSDL3.so.0.3.0 

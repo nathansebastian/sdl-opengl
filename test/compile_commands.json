@@ -1,0 +1,16 @@
+
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-g",
+      "-I/usr/local/include",
+      "-o",
+      "hello",
+      "hello.c"
+    ],
+    "directory": "/root/home/Documents/opengl/sdl/test",
+    "file": "/root/home/Documents/opengl/sdl/test/hello.c",
+    "output": "/root/home/Documents/opengl/sdl/test/hello"
+  }
+]
